@@ -26,7 +26,7 @@
   --ink: #171717;
   --muted: #625F58;
   --gold: #B08A3E;
-  --acc-inventory: #8A6A26; --acc-milim: #9C5426; --acc-ringo: #B8452A;
+  --acc-inventory: #8A6A26; --acc-milim: #9C5426; --acc-ringo: #B8452A; --acc-vlog: #1E3AD6;
   --line: #ECE6D8;
   --soft: #FAF8F3;
   --line-strong: #CFC5AE;
@@ -41,7 +41,7 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --paper: #0A0A0A; --ink: #F2EFE8; --muted: #A6A39C; --gold: #D2AE62;
-    --acc-inventory: #D2AE62; --acc-milim: #E6A574; --acc-ringo: #F2876A;
+    --acc-inventory: #D2AE62; --acc-milim: #E6A574; --acc-ringo: #F2876A; --acc-vlog: #9FB0FF;
     --line: #242322; --soft: #141413; --line-strong: #3B3A37;
     --btn: #F2EFE8; --btn-text: #0A0A0A;
     --danger: #FF7A6E; --ok: #4ADE9B;
@@ -49,7 +49,7 @@
 }
 :root[data-theme="dark"] {
   --paper: #0A0A0A; --ink: #F2EFE8; --muted: #A6A39C; --gold: #D2AE62;
-  --acc-inventory: #D2AE62; --acc-milim: #E6A574; --acc-ringo: #F2876A;
+  --acc-inventory: #D2AE62; --acc-milim: #E6A574; --acc-ringo: #F2876A; --acc-vlog: #9FB0FF;
   --line: #242322; --soft: #141413; --line-strong: #3B3A37;
   --btn: #F2EFE8; --btn-text: #0A0A0A;
   --danger: #FF7A6E; --ok: #4ADE9B;
@@ -60,6 +60,7 @@
 [data-app="inventory"] { --accent: var(--acc-inventory); }
 [data-app="milim"] { --accent: var(--acc-milim); }
 [data-app="ringo"] { --accent: var(--acc-ringo); }
+[data-app="vlog"] { --accent: var(--acc-vlog); }
 
 /* ===== Language: show only the active one (Hebrew by default) ===== */
 :root:not([data-lang="en"]) [data-l="en"],
